@@ -1,0 +1,5 @@
+python-molecule (100:26.12.0-1) UNRELEASED; urgency=medium
+
+  * https://github.com/ansible-community/molecule/releases/tag/v26.12.0
+
+ -- Wong Hoi Sing Edison <hswong3i@pantarei-design.com>  Thu, 03 Dec 2026 20:57:22 +0800
